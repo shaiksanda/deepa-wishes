@@ -1,0 +1,12 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #4CAF50;
+    /* same green as button for consistency */
+    padding: 12px 24px;
+    color: white;
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+}
